@@ -2,10 +2,7 @@
 
 **CSE473 - LLM & Agentic AI · Group 26**
 
-| Name | Registration No. |
-|---|---|
-| **Tirtharaj Dutta Roy** | **12323508** |
-| Krishna Sharma | 12313177 |
+**Team:** Tirtharaj Dutta Roy · Krishna Sharma
 
 **Challenge:** NASA Space Apps · *"Make a Moonquake Map 2.0"*
 **Problem:** Lunar seismic data is hard to classify and visualise.
@@ -169,7 +166,7 @@ Event type codes (column `T2`) were decoded and verified against the official co
 ##  Project structure
 
 ```
-CSE473_26_12323508_12313177/
+SeismicSense/
 ├── app.py                  # Streamlit interface (6 tabs)
 ├── train.py                # re-trains the classifier, writes reports/metrics.json
 ├── evaluate_agents.py      # measures the LLM Seismologist vs the classifier on test events

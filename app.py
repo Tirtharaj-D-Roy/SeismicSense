@@ -1,7 +1,7 @@
 """
 SeismicSense - Planetary Seismic Event Mapper
 CSE473 · LLM & Agentic AI · Group 26
-Tirtharaj Dutta Roy (12323508) · Krishna Sharma (12313177)
+Tirtharaj Dutta Roy · Krishna Sharma
 
 Run:  streamlit run app.py
 """
@@ -58,7 +58,7 @@ def info(c):
 with st.sidebar:
     st.markdown("## 🌕 SeismicSense")
     st.caption("Planetary Seismic Event Mapper\n\nCSE473 · LLM & Agentic AI · Group 26")
-    st.markdown("**Tirtharaj Dutta Roy** · 12323508  \n**Krishna Sharma** · 12313177")
+    st.markdown("**Tirtharaj Dutta Roy**  \n**Krishna Sharma**")
     st.divider()
     st.markdown("### 🧠 AI brain (LLM)")
     names = list(PROVIDERS)
